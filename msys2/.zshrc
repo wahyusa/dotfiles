@@ -36,9 +36,10 @@ fi
 # 1. Load Autosuggestions
 source ~/.zsh/plugins/zsh-autosuggestions/zsh-autosuggestions.zsh
 
-# 2. Configure Autosuggestion Keybind
-# Binds the Right-Arrow key to accept the current suggestion
-bindkey '^[[C' autosuggest-accept
+# 2. Keep Right-Arrow bound to forward-char
+# zsh-autosuggestions wraps forward-char by default (accepts at EOL, moves cursor mid-line)
+bindkey '^[[C' forward-char
+bindkey '^[OC' forward-char
 
 # 3. Load Syntax Highlighting (MUST BE LAST LINE)
 
