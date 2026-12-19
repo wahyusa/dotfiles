@@ -1,0 +1,6 @@
+astro-build.astro-vscode
+bradlc.vscode-tailwindcss
+esbenp.prettier-vscode
+google.google-antigravity
+vivaxy.vscode-conventional-commits
+wakatime.vscode-wakatime

@@ -1,0 +1,44 @@
+{
+    "security.workspace.trust.untrustedFiles": "open",
+    "workbench.startupEditor": "none",
+    "editor.unicodeHighlight.ambiguousCharacters": false,
+    "github.copilot.nextEditSuggestions.enabled": false,
+    "github.copilot.enable": {
+        "*": false,
+        "plaintext": false,
+        "markdown": false,
+        "scminput": false
+    },
+    "terminal.integrated.profiles.windows": {
+        "UCRT64 (zsh)": {
+            "path": "C:\\msys64\\usr\\bin\\zsh.exe",
+            "args": ["-i", "-l"],
+            "env": {
+                "HOME": "/home/ThinkPad",
+                "MSYSTEM": "UCRT64",
+                "CHERE_INVOKING": "1",
+                "LANG": "en_US.UTF-8",
+                "TZ": "Asia/Bangkok",
+                "__MSYS2_WINDOWS_VERSION_WARNING_DONE": "true"
+            }
+        }
+    },
+    "terminal.integrated.defaultProfile.windows": "UCRT64 (zsh)",
+    "terminal.integrated.automationProfile.windows": {
+        "path": "C:\\msys64\\usr\\bin\\zsh.exe",
+        "args": ["-l"],
+        "env": {
+            "HOME": "/home/ThinkPad",
+            "MSYSTEM": "UCRT64",
+            "CHERE_INVOKING": "1",
+            "LANG": "en_US.UTF-8",
+            "TZ": "Asia/Bangkok",
+            "__MSYS2_WINDOWS_VERSION_WARNING_DONE": "true"
+        }
+    },
+    "git.path": "C:\\msys64\\usr\\bin\\git.exe",
+    "terminal.integrated.fontFamily": "CaskaydiaCove Nerd Font",
+    "chat.copilotCliCommand.enabled": false,
+    "terminal.integrated.initialHint": false,
+    "editor.formatOnSave": true
+}

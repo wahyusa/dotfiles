@@ -1,0 +1,25 @@
+# Secrets & credentials — never commit
+id_*
+*.pem
+*.key
+*.p12
+*.pfx
+agent.env
+agent/
+sockets/
+known_hosts*
+allowed_signers
+.npmrc
+.wakatime.cfg
+.claude.json
+config.json
+mcp_config.json
+
+# Generated shell caches & history
+.zcompdump*
+.dircolors.zsh
+.zsh_history
+.bash_history
+.lesshst
+.node_repl_history
+.python_history

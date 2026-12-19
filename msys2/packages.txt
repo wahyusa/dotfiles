@@ -1,0 +1,17 @@
+base
+filesystem
+git
+mingw-w64-ucrt-x86_64-android-tools
+mingw-w64-ucrt-x86_64-bat
+mingw-w64-ucrt-x86_64-bottom
+mingw-w64-ucrt-x86_64-eza
+mingw-w64-ucrt-x86_64-fd
+mingw-w64-ucrt-x86_64-github-cli
+mingw-w64-ucrt-x86_64-jq
+mingw-w64-ucrt-x86_64-python
+mingw-w64-ucrt-x86_64-python-pip
+mingw-w64-ucrt-x86_64-ripgrep
+mingw-w64-ucrt-x86_64-yazi
+msys2-runtime
+unzip
+zsh

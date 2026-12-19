@@ -1,0 +1,11 @@
+{
+  "name": "ucrt64-shell",
+  "displayName": "MSYS2 UCRT64 Zsh Shell",
+  "version": "1.0.0",
+  "description": "Always execute Antigravity terminal commands through MSYS2 UCRT64 Zsh instead of Windows PowerShell expressions.",
+  "suggestedPrompts": [
+    "Run build and test commands in UCRT64 Zsh",
+    "Search files in the workspace with fd and rg",
+    "Check active UCRT64 packages and fnm Node version"
+  ]
+}
