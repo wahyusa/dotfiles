@@ -103,9 +103,9 @@ MSYS2's POSIX `fork()` emulation on Windows makes extra subprocess spawns expens
 
    ```sh
    cp msys2/.zshenv msys2/.zshrc msys2/.gitconfig ~/
-   mkdir -p ~/.ssh/sockets
+   mkdir -p ~/.ssh
    cp msys2/.ssh/config ~/.ssh/config
-   chmod 700 ~/.ssh ~/.ssh/sockets
+   chmod 700 ~/.ssh
    chmod 600 ~/.ssh/config
    ```
 
